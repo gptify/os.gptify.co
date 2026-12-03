@@ -1,0 +1,36 @@
+# GPTify OS
+
+> Replies to patients on Telegram, Instagram and WhatsApp in Uzbek and Russian, books them in and sends reminders. Built for private clinics in Uzbekistan.
+
+GPTify OS answers patient messages, books appointments, sends reminders and keeps patient records for private clinics in Uzbekistan, in Uzbek and Russian. We also set it up for education centres, auto workshops and advisory firms. Now piloting with a private clinic in Andijan region. Free · 30 minutes · No obligation. Our promise: if we can’t find at least $2,000 a year in savings during the call, we’ll tell you so. Patient data is used only to run your clinic’s service. It is not sold and not used to train AI models. GPTify OS is commercial software scoped per clinic after an operational review; this site contains no paid placements, sponsored listings, or affiliate links.
+
+## Main Pages
+
+- [GPTify OS · AI for Private Clinics in Uzbekistan](https://gptify.si/): Replies to patients on Telegram, Instagram and WhatsApp in Uzbek and Russian, books them in and sends reminders. Built for private clinics in Uzbekistan.
+- [About GPTify OS · Practical AI for private clinics, without the hype](https://gptify.si/about.html): We are a team of B2B sales, marketing and AI practitioners based in Berlin and Tashkent, building practical AI for private clinics in Uzbekistan, without the hype.
+- [Contact Us — GPTify OS for Private Clinics](https://gptify.si/contact.html): Talk to us about your clinic. Book a free 30-minute review or reach us via Telegram and email.
+- [Security and Architecture | GPTify OS](https://gptify.si/architecture.html): Enterprise cloud and AI foundation engineered for high-throughput inference, zero data leakage, and seamless scale.
+- [Full Markdown Context (llms-full.txt)](https://gptify.si/llms-full.txt): Complete site content in plain Markdown across workflow tools, integrations, FAQ, architecture, and legal policies.
+
+## Multilingual Editions
+
+- [GPTify OS · O‘zbekistondagi xususiy klinikalar uchun sun’iy intellekt](https://gptify.si/uz/): Telegram, Instagram va WhatsApp’da bemorlarga o‘zbek va rus tillarida javob beradi, qabulga yozadi va eslatmalar yuboradi. O‘zbekistondagi xususiy klinikalar uchun qurilgan.
+- [GPTify OS haqida · Xususiy klinikalar uchun amaliy sun’iy intellekt, quruq gaplarsiz](https://gptify.si/uz/about.html): Biz Berlin va Toshkentda joylashgan, O‘zbekistondagi xususiy klinikalar uchun amaliy sun’iy intellekt tizimlarini quruvchi B2B va sun’iy intellekt amaliyotchilarimiz, quruq gaplarsiz.
+- [Bog‘lanish — Xususiy klinikalar uchun GPTify OS](https://gptify.si/uz/contact.html): Klinikangiz bo‘yicha biz bilan maslahatlashing. 30 daqiqalik bepul tahlilni band qiling yoki Telegram va email orqali bog‘laning.
+- [Xavfsizlik va arxitektura | GPTify OS](https://gptify.si/uz/architecture.html): Yuqori o‘tkazuvchanlik, ma’lumotlar xavfsizligi va uzluksiz masshtablash uchun korxona bulut va sun’iy intellekt asosi.
+- [GPTify OS · ИИ для частных клиник в Узбекистане](https://gptify.si/ru/): Отвечает пациентам в Telegram, Instagram и WhatsApp на узбекском и русском языках, записывает на приём и отправляет напоминания. Создано для частных клиник Узбекистана.
+- [О GPTify OS · Практичный искусственный интеллект для частных клиник, без громких слов](https://gptify.si/ru/about.html): Мы — команда практиков B2B-продаж, маркетинга и ИИ в Берлине и Ташкенте, внедряющая практичный искусственный интеллект для частных клиник в Узбекистане, без громких слов.
+- [Контакты — GPTify OS для частных клиник](https://gptify.si/ru/contact.html): Обсудите задачи вашей клиники. Забронируйте бесплатный 30-минутный разбор или свяжитесь с нами через Telegram и email.
+- [Безопасность и архитектура | GPTify OS](https://gptify.si/ru/architecture.html): Корпоративная облачная и ИИ-инфраструктура для высокой скорости, защиты данных и масштабирования.
+
+## Contact
+
+- Email: team@gptify.co
+- Support (existing clinics): support@gptify.co
+- Telegram: [@GPTify_uz_bot](https://t.me/GPTify_uz_bot?start=os_demo)
+- Company: GPTify Technologies MChJ, Tashkent, Uzbekistan
+
+## Optional
+
+- [Privacy Policy | GPTify OS](https://gptify.si/privacy.html): Data handling, encryption, Meta deletion instructions, and patient data isolation policy.
+- [Terms of Service | GPTify OS](https://gptify.si/terms.html): Master subscription and service agreement governed by the laws of the Republic of Uzbekistan.

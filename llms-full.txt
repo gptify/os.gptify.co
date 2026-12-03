@@ -1,0 +1,505 @@
+# GPTify OS — Full Documentation
+
+> Replies to patients on Telegram, Instagram and WhatsApp in Uzbek and Russian, books them in and sends reminders. Built for private clinics in Uzbekistan.
+
+Canonical URL: https://gptify.si/
+Pricing & Commercial Model: Custom clinic implementation scoped after a free 30-minute review. No public fixed-price tiers are listed on the site.
+Sponsorship & Affiliate Disclosure: This site contains no paid placements, sponsored listings, or affiliate links.
+
+---
+
+## Language Edition: English (https://gptify.si/)
+
+### Home (https://gptify.si/)
+
+**Every patient message answered. Every appointment booked.**
+
+Replies to patients on Telegram, Instagram and WhatsApp in Uzbek and Russian, books them in and sends reminders. Built for private clinics in Uzbekistan.
+
+- Offer: Book a free demo (Free · 30 minutes · No obligation)
+- Pilot Status: Now piloting with a private clinic in Andijan region — We measure replies, bookings and no-shows week by week, against the clinic’s own numbers from before. Results will be published here with the clinic’s permission.
+
+#### Where clinics lose patients today.
+
+- **Evening messages wait until morning**: Patients write on Instagram and Telegram after work. By the time reception replies, many have booked somewhere else.
+- **Reception is on the phone all day**: Staff answer the same questions about prices, doctors and opening hours instead of looking after patients at the desk.
+- **Empty chairs from no-shows**: Without a reminder, booked patients forget, and the doctor’s time is lost.
+- **Records in notebooks and chats**: Patient details are spread across paper, phones and messengers, so nobody has the full picture.
+
+#### From first message to the patient in the chair.
+
+Most clinics start with Ailo and Bandla, then add the rest.
+
+- **Ailo (01 · ANSWER) — Answers every patient**: Replies on Telegram, Instagram and WhatsApp within seconds, in Uzbek or Russian, day and night. (Passes the patient to Bandla)
+- **Bandla (02 · BOOK) — Books the appointment**: Offers real free slots from your doctors’ schedules and sends reminders before the visit. (Saves the visit in ILDAM)
+- **ILDAM (03 · RECORD) — Keeps the patient record**: Every patient, visit and payment in one place, instead of notebooks and phones. (Prepares the visit for Mirzo)
+- **Mirzo (04 · NOTE) — Writes up the visit**: Turns the doctor’s consultation into notes and next steps, with no bot in the room. (Updates the record in ILDAM)
+
+#### Works with the tools your clinic already uses
+
+Telegram, WhatsApp Business, Instagram Direct, LinkedIn, Google Calendar, Outlook, Zoom, Google Meet, Microsoft Teams, 1C, Click, Payme, Uzum
+
+#### How much reception time could you get back?
+
+- Reception and admin staff: 3
+- Hours per person per week on messages and calls: 20
+- Average monthly salary: $391
+- Estimated yearly savings: ~$5,132 — About $428 a month · 42 hours back every week
+- Estimate only: assumes 70% of repetitive hours can be automated, 50 working weeks and 160 working hours a month.
+
+#### Built for the trust clinics depend on.
+
+- **Patients know who they’re talking to**: The assistant says it is automated and asks for consent before it takes a name or phone number.
+- **Medical questions go to your staff**: Ailo never gives medical advice. Symptoms, results and complaints are passed to a person at once.
+- **Never sold, never used for training**: Patient data is used only to run your clinic’s service. It is not sold and not used to train AI models.
+- **Storage agreed with each clinic**: Where data is kept is agreed in writing before launch, in line with Uzbekistan’s personal data law.
+
+#### Three steps to a working system.
+
+1. **Review**: We look at your messages, doctors’ schedules and no-shows, and agree what to measure.
+2. **Set up**: We connect your channels, load schedules and prices, and train your reception team.
+3. **Go live**: We switch it on and review the numbers with you every week.
+
+GPTify OS also runs in education centres, auto workshops and advisory firms.
+
+#### What clinics ask first.
+
+**Will patients know they are talking to an assistant?**
+Yes. Ailo introduces itself as the clinic’s automated assistant, and your staff can take over any conversation at any time.
+
+**What happens with medical questions?**
+Ailo does not give medical advice. Questions about symptoms, test results or treatment, and any complaint, are passed straight to a member of staff.
+
+**Which languages does it speak?**
+Uzbek and Russian. It replies in the language the patient writes in.
+
+**Does it work with our doctors’ schedules?**
+Yes. Bandla connects to Google Calendar, Outlook and your staff shifts. It checks real availability before confirming a slot and sends reminders to reduce no-shows.
+
+**How long does setup take?**
+The core setup takes from 48 hours to 5 business days. After that we train your team live, give you video guides and monitor the system for the first 14 days.
+
+**How is patient data protected?**
+Everything runs on accounts and servers agreed with your clinic, with encrypted databases and strict access controls. Patient data stays yours and is never used to train AI models.
+
+#### Free 30-minute review for your clinic.
+
+We look at where your clinic loses patients and reception time, and give you a practical plan. No sales pressure.
+
+Our promise: if we can’t find at least $2,000 a year in savings during the call, we’ll tell you so.
+
+### About (https://gptify.si/about.html)
+
+**Practical AI for private clinics, without the hype.**
+
+GPTify OS answers patient messages, books appointments, sends reminders and keeps patient records for private clinics in Uzbekistan, in Uzbek and Russian. We also set it up for education centres, auto workshops and advisory firms.
+
+- **Who’s behind it**: We are a team of B2B sales, marketing and AI practitioners based in Europe and Central Asia, with offices in Berlin and Tashkent.
+  - Shukhrat Iskandarov — Founder and Chief AI Strategist (Berlin)
+  - Davlatbek Iskandarov — Chief Scientific and AI Expert (Uzbekistan)
+- **How we work**: Before we switch anything on, we look at how your clinic handles messages, bookings and no-shows today, and agree what to measure. Then we connect your channels, load your doctors’ schedules and prices, and train your reception team. After launch we review the numbers with you every week.
+- **How we handle your data**: Patients are told they are talking to an automated assistant and asked for consent before they share their details. Where patient data is stored is agreed with each clinic in writing. We use the official Meta APIs, encrypted databases and strict access controls, and patient data is never sold or used to train AI models. Details are in our Privacy Policy.
+- **What else we do**: GPTify also publishes AI Insights for Sales & Marketing, a weekly newsletter, runs GTM Shelf, a directory of AI tools for sales and marketing teams, and trains teams in Uzbekistan through GPTify Uzbekistan. We build custom AI agents with our partner Cubeo AI.
+- **Talk to us**: Want to see GPTify OS working with your clinic’s own messages? Write to team@gptify.co, message us on Telegram, or use the contact page.
+
+### Contact (https://gptify.si/contact.html)
+
+**Talk to us about your clinic.**
+
+Book a free 30-minute review, ask a question, or write to us in Uzbek, Russian or English.
+
+- Telegram: [@GPTify_uz_bot](https://t.me/GPTify_uz_bot?start=os_demo) (The fastest way to reach us.)
+- Email: team@gptify.co (Demos, partnerships and general questions.)
+- Support for clinics using GPTify OS: support@gptify.co
+- Company: GPTify Technologies MChJ, Tashkent, Uzbekistan
+
+### Security and Architecture (https://gptify.si/architecture.html)
+
+**Engineered for High-Throughput Inference, Zero Data Leakage, and Seamless Scale.**
+
+Built on multi-model LLM routing, isolated tenant data boundaries, and event-driven webhooks. Built for Microsoft Azure, Google Cloud Vertex AI, and high-performance serverless runtimes.
+
+- **Patient Data & Privacy**: Patient data is encrypted, never sold, and never used to train AI models.
+- **Multi-Model Foundation Routing**: Dual-routed inference between Google Gemini 2.0 Flash (sub-800ms triage) and Azure OpenAI GPT-4o (complex clinical reasoning). Automatic fallback and local context caching. (Gemini 2.0 Flash · Azure OpenAI · <800ms Latency)
+- **Real-Time Audio & Speech (Mirzo)**: Whisper Large-v3 and Gemini Multimodal audio pipelines transcribing staff voice notes and client calls. Native Uzbek & Russian dialect processing with clinical action synthesis. (Whisper Large-v3 · Gemini Multimodal · UZ/RU Speech)
+- **Zero-Retention Tenant Isolation**: PostgreSQL with strict Row-Level Security (RLS) and pgvector semantic indexing. Patient records and proprietary business data are fully encrypted (AES-256) and never used to train LLMs. (AES-256 · Row-Level Security)
+- **Event-Driven Agentic Dispatch**: Asynchronous event bus orchestrating instantaneous cross-agent handoffs (Ailo → Bandla → ILDAM). Open bidirectional webhooks for Telegram Mini Apps, Click, Payme, 1C, and Modme. (1C ERP Webhooks · Idempotent)
+
+---
+
+## Language Edition: O‘zbekcha (Uzbek) (https://gptify.si/uz/)
+
+### Home (https://gptify.si/uz/)
+
+**Bemorlarning har bir xabariga javob beriladi. Har bir bemor qabulga yoziladi.**
+
+Bemorlarga Telegram, Instagram va WhatsApp’da o‘zbek va rus tillarida javob beradi, ularni qabulga yozadi va eslatmalar yuboradi. O‘zbekistondagi xususiy klinikalar uchun ishlab chiqilgan.
+
+- Offer: Bepul demoni band qilish (Bepul · 30 daqiqa · Hech qanday majburiyatsiz)
+- Pilot Status: Andijon viloyatidagi xususiy klinikada sinov boshlandi. — Biz javoblar tezligi, qabulga yozilishlar va kelmaganlar sonini har hafta klinikaning avvalgi ko‘rsatkichlari bilan solishtirib boramiz. Natijalar klinika roziligi bilan shu yerda e’lon qilinadi.
+
+#### Bugungi kunda klinikalar qayerda bemorlarni yo‘qotmoqda.
+
+- **Kechki xabarlar tonggacha javobsiz qoladi**: Bemorlar ishdan keyin Instagram va Telegram’da yozadilar. Qabulxona javob berguncha, ko‘pchilik boshqa joyga yozilib bo‘ladi.
+- **Qabulxona kun bo‘yi telefonda band**: Xodimlar peshtaxta oldidagi bemorlarga qarash o‘rniga, kun bo‘yi narxlar, shifokorlar va ish vaqti haqidagi bir xil savollarga javob berishadi.
+- **Bemor kelmasligi sababli bo‘sh qolgan kreslolar**: Eslatmasiz, yozilgan bemorlar kelishni unutishadi va shifokorning qimmatli vaqti zoye ketadi.
+- **Daftarlar va yozishmalardagi qaydlar**: Bemor ma’lumotlari qog‘oz, telefon va messenjerlarda tarqoq holda bo‘ladi, shuning uchun hech kim to‘liq manzaraga ega bo‘lolmaydi.
+
+#### Birinchi xabardan boshlab bemor qabuliga qadar.
+
+Ko‘pgina klinikalar dastlab Ailo va Bandla bilan boshlab, qolganlarini keyinroq qo‘shadilar.
+
+- **Ailo (01 · JAVOB) — Har bir bemorga javob beradi**: Telegram, Instagram va WhatsApp’da bir necha soniyada, o‘zbek yoki rus tilida, kecha-yu kunduz javob beradi. (Bemorni Bandla’ga uzatadi)
+- **Bandla (02 · QABULGA YOZISH) — Qabulni band qiladi**: Shifokorlaringiz jadvalidagi haqiqiy bo‘sh vaqtlarni taklif qiladi va tashrifdan oldin eslatmalar yuboradi. (Tashrifni ILDAM’ga saqlaydi)
+- **ILDAM (03 · QAYD ETISH) — Bemor tarixini saqlaydi**: Daftarlar va telefonlar o‘rniga har bir bemor, tashrif va to‘lov yagona joyda saqlanadi. (Tashrifni Mirzo uchun tayyorlaydi)
+- **Mirzo (04 · XULOSA) — Tashrif xulosasini tuzadi**: Xonada hech qanday bot bo‘lmagan holda, shifokor konsultatsiyasini qaydlar va keyingi qadamlarga aylantiradi. (ILDAM’dagi yozuvni yangilaydi)
+
+#### Klinikangiz allaqachon foydalanayotgan vositalar bilan ishlaydi
+
+Telegram, WhatsApp Business, Instagram Direct, LinkedIn, Google Calendar, Outlook, Zoom, Google Meet, Microsoft Teams, 1C, Click, Payme, Uzum
+
+#### Qabulxonaning qancha vaqtini tejab qolishingiz mumkin?
+
+- Qabulxona va ma’muriyat xodimlari: 3
+- Bir xodimning haftasiga xabarlar va qo‘ng‘iroqlarga sarflaydigan vaqti: 20
+- O‘rtacha oylik maosh: $391
+- Yillik taxminiy tejamkorlik: ~$5,132 — Oyiga qariyb $428 · Har hafta 42 soat tejaladi
+- Faqat taxminiy hisob-kitob: bir xil takrorlanuvchi ishlarning 70% avtomatlashtirilishi, yiliga 50 ish haftasi va oyiga 160 ish soati asosida hisoblangan.
+
+#### Bemorlar ishonchini saqlash uchun qurilgan.
+
+- **Bemorlar kim bilan muloqot qilayotganini bilishadi**: Yordamchi tizim avtomatlashtirilganini bildiradi va ism yoki telefon raqamini olishdan oldin bemor roziligini so‘raydi.
+- **Tibbiy savollar darhol xodimlaringizga yo‘naltiriladi**: Ailo hech qachon tibbiy maslahat bermaydi. Belgilar, tahlil natijalari va shikoyatlar zudlik bilan jonli mutaxassisga topshiriladi.
+- **Sotilmaydi va modellarni o‘qitish uchun ishlatilmaydi**: Bemor ma’lumotlari faqat klinikangiz xizmatini yuritish uchun qo‘llaniladi. Ular uchinchi shaxslarga sotilmaydi va sun’iy intellekt modellarini o‘qitish uchun ishlatilmaydi.
+- **Ma’lumotlarni saqlash har bir klinika bilan kelishiladi**: Ma’lumotlar qayerda saqlanishi O‘zbekiston Respublikasining shaxsga doir ma’lumotlar to‘g‘risidagi qonuniga muvofiq, ishga tushirishdan oldin yozma ravishda kelishiladi.
+
+#### Ishlaydigan tizim sari uch qadam.
+
+1. **Tahlil**: Xabarlaringiz, shifokorlar jadvali va kelmaganlar statistikasini ko‘rib chiqamiz, so‘ngra nimalarni o‘lchashni kelishib olamiz.
+2. **Sozlash**: Muloqot kanallaringizni ulaymiz, jadval va narxlarni kiritamiz hamda qabulxona xodimlarini o‘qitamiz.
+3. **Ishga tushirish**: Tizimni ishga tushiramiz va har hafta siz bilan ko‘rsatkichlarni birgalikda tahlil qilamiz.
+
+GPTify OS shuningdek o‘quv markazlari, avtoservislar va konsalting kompaniyalarida ham ishlaydi.
+
+#### Klinikalar eng ko‘p beradigan savollar.
+
+**Bemorlar yordamchi bilan gaplashayotganini bilishadimi?**
+Ha. Ailo o‘zini klinikaning avtomatlashtirilgan yordamchisi sifatida tanishtiradi va xodimlaringiz istalgan paytda suhbatni o‘z qo‘llariga olishlari mumkin.
+
+**Tibbiy savollar bo‘lganda nima bo‘ladi?**
+Ailo tibbiy maslahat bermaydi. Belgilar, tahlil natijalari yoki davolanish haqidagi savollar hamda har qanday shikoyat to‘g‘ridan-to‘g‘ri klinika xodimiga uzatiladi.
+
+**U qaysi tillarda muloqot qiladi?**
+O‘zbek va rus tillarida. Bemor qaysi tilda yozsa, shu tilda javob beradi.
+
+**U shifokorlarimizning jadvali bilan ishlaydimi?**
+Ha. Bandla Google Calendar, Outlook va xodimlaringiz navbatchilik jadvaliga ulanadi. U vaqtni tasdiqlashdan oldin bo‘sh o‘rinlarni tekshiradi va kelmaslik holatlarini kamaytirish uchun eslatmalar yuboradi.
+
+**Sozlash qancha vaqt oladi?**
+Asosiy sozlash 48 soatdan 5 ish kunigacha vaqt oladi. Shundan so‘ng biz xodimlaringizga jonli tarzda o‘rgatamiz, videoqo‘llanmalar taqdim etamiz va dastlabki 14 kun davomida tizimni kuzatib boramiz.
+
+**Bemorlar ma’lumotlari qanday himoyalanadi?**
+Barchasi klinikangiz bilan kelishilgan hisoblar va serverlarda, shifrlangan ma’lumotlar bazasi va qat’iy kirish nazorati ostida ishlaydi. Bemor ma’lumotlari sizning mulkingiz bo‘lib qoladi va sun’iy intellekt modellarini o‘qitish uchun ishlatilmaydi.
+
+#### Klinikangiz uchun 30 daqiqalik bepul tahlil.
+
+Klinikangiz qayerda bemorlarni va qabulxona vaqtini yo‘qotayotganini ko‘rib chiqamiz hamda amaliy reja tuzib beramiz. Hech qanday sotuv bosimisiz.
+
+Va’damiz: agar suhbat davomida yiliga kamida $2 000 miqdorida tejamkorlik imkoniyatini topa olmasak, buni sizga ochiq aytamiz.
+
+### About (https://gptify.si/uz/about.html)
+
+**Xususiy klinikalar uchun amaliy sun’iy intellekt, quruq gaplarsiz.**
+
+GPTify OS O‘zbekistondagi xususiy klinikalar uchun bemorlar xabarlariga o‘zbek va rus tillarida javob beradi, ularni qabulga yozadi, eslatmalar yuboradi va bemorlar tarixini yuritadi. Shuningdek, biz ushbu tizimni o‘quv markazlari, avtoservislar va konsalting kompaniyalari uchun ham sozlab beramiz.
+
+- **Loyiha ortida kim turibdi**: Biz Yevropa va Markaziy Osiyoda faoliyat yurituvchi, Berlin va Toshkentda ofislariga ega B2B sotuvlar, marketing va sun’iy intellekt amaliyotchilari jamoasimiz.
+  - Shukhrat Iskandarov — Asoschi va Bosh sun’iy intellekt strategi (Berlin)
+  - Davlatbek Iskandarov — Ilmiy rahbar va sun’iy intellekt eksperti (O‘zbekiston)
+- **Qanday ishlaymiz**: Har qanday narsani ishga tushirishdan oldin, klinikangiz bugungi kunda xabarlar, qabulga yozishlar va kelmaslik holatlarini qanday boshqarayotganini o‘rganamiz va nimalarni o‘lchashni kelishib olamiz. So‘ngra muloqot kanallaringizni ulaymiz, shifokorlar jadvali va narxlarni kiritamiz hamda qabulxona xodimlaringizni o‘qitamiz. Ishga tushirilgach, har hafta siz bilan ko‘rsatkichlarni birgalikda tahlil qilamiz.
+- **Ma’lumotlaringiz bilan qanday ishlaymiz**: Bemorlarga avtomatlashtirilgan yordamchi bilan gaplashayotganliklari ma’lum qilinadi va ma’lumotlarni ulashishdan oldin ularning roziligi olinadi. Bemor ma’lumotlari qayerda saqlanishi har bir klinika bilan yozma ravishda kelishiladi. Biz rasmiy Meta API’lari, shifrlangan ma’lumotlar bazalari va qat’iy kirish nazoratidan foydalanamiz, bemor ma’lumotlari esa hech qachon sotilmaydi yoki sun’iy intellekt modellarini o‘qitish uchun ishlatilmaydi. Batafsil ma’lumotlar Maxfiylik siyosatimizda keltirilgan.
+- **Yana nimalar bilan shug‘ullanamiz**: GPTify shuningdek haftalik AI Insights for Sales & Marketing xabarnomasini chop etadi, savdo va marketing jamoalari uchun sun’iy intellekt vositalari katalogi bo‘lgan GTM Shelf loyihasini yuritadi hamda GPTify Uzbekistan orqali O‘zbekistondagi jamoalarni o‘qitadi. Hamkorimiz Cubeo AI bilan birgalikda maxsus sun’iy intellekt agentlarini quramiz.
+- **Biz bilan bog‘laning**: GPTify OS klinikangizning real xabarlari bilan qanday ishlashini ko‘rmoqchimisiz? team@gptify.co manziliga yozing, Telegram orqali murojaat qiling yoki bog‘lanish sahifasidan foydalaning.
+
+### Contact (https://gptify.si/uz/contact.html)
+
+**Klinikangiz haqida biz bilan gaplashing.**
+
+30 daqiqalik bepul tahlilni band qiling, savol bering yoki bizga o‘zbek, rus yoki ingliz tillarida yozing.
+
+- Telegram: [@GPTify_uz_bot](https://t.me/GPTify_uz_bot?start=os_demo) (Biz bilan bog‘lanishning eng tezkor yo‘li.)
+- Email: team@gptify.co (Demolar, hamkorlik va umumiy savollar uchun.)
+- GPTify OS’dan foydalanayotgan klinikalar uchun qo‘llab-quvvatlash: support@gptify.co
+- Kompaniya: GPTify Technologies MChJ, Toshkent, O‘zbekiston
+
+### Security and Architecture (https://gptify.si/uz/architecture.html)
+
+**Yuqori o‘tkazuvchanlik, ma’lumotlar sizib chiqishini nolga tushirish va uzluksiz masshtablash uchun ishlab chiqilgan.**
+
+Ko‘p modelli LLM marshrutlash, alohida mijoz ma’lumotlari chegaralari va hodisalarga asoslangan vebhuklar. Microsoft Azure, Google Cloud Vertex AI va yuqori unumdor serverless muhitlari uchun mo‘ljallangan.
+
+- **Bemorlar ma’lumotlari va maxfiylik**: Bemorlar ma’lumotlari shifrlanadi, hech qachon sotilmaydi va sun’iy intellekt modellarini o‘qitish uchun ishlatilmaydi.
+- **Ko‘p modelli asosiy marshrutlash**: Google Gemini 2.0 Flash (800ms dan tez saralash) va Azure OpenAI GPT-4o (murakkab klinik mantiq) o‘rtasida ikki yo‘nalishli taqsimlash. Avtomatik zaxira va mahalliy kontekst keshi. (Gemini 2.0 Flash · Azure OpenAI · <800ms kechikish)
+- **Jonli audio va nutq tahlili (Mirzo)**: Xodimlar ovozli xabarlari va mijozlar qo‘ng‘iroqlarini transkripsiya qiluvchi Whisper Large-v3 va Gemini Multimodal audiotizimi. O‘zbek va rus lahjalarini to‘liq qayta ishlash. (Whisper Large-v3 · Gemini Multimodal · O‘zbek/Rus nutqi)
+- **Mijoz ma’lumotlarining saqlanmaslik izolyatsiyasi**: Qat’iy Row-Level Security (RLS) va pgvector semantik indekslash bilan PostgreSQL. Bemor qaydlari va biznes ma’lumotlari to‘liq shifrlangan (AES-256) va hech qachon LLM o‘qitish uchun ishlatilmaydi. (AES-256 · Row-Level Security)
+- **Hodisalarga asoslangan agentlar dispetcherligi**: Agentlararo bir lahzalik uzatishlarni boshqaruvchi asinxron hodisalar shinasi (Ailo → Bandla → ILDAM). Telegram Mini App, Click, Payme, 1C va Modme uchun ochiq ikki tomonlama vebhuklar. (1C ERP Webhooks · Idempotent)
+
+---
+
+## Language Edition: Русский (Russian) (https://gptify.si/ru/)
+
+### Home (https://gptify.si/ru/)
+
+**Ответ на каждое сообщение пациента. Каждый пациент записан на приём.**
+
+Отвечает пациентам в Telegram, Instagram и WhatsApp на узбекском и русском языках, записывает на приём и отправляет напоминания. Создано для частных клиник Узбекистана.
+
+- Offer: Забронировать демо (Бесплатно · 30 минут · Никаких обязательств)
+- Pilot Status: Пилот в частной клинике Андижанской области. — Мы еженедельно отслеживаем скорость ответов, записи и неявки в сравнении с прошлыми показателями клиники. Результаты будут опубликованы здесь с согласия руководства.
+
+#### Где клиники теряют пациентов сегодня.
+
+- **Вечерние сообщения ждут утра**: Пациенты пишут в Instagram и Telegram после работы. К моменту, когда регистратура отвечает утром, многие уже записались в другое место.
+- **Регистратура целый день на телефоне**: Сотрудники отвечают на одни и те же вопросы о ценах, врачах и графике работы вместо живой заботы о пациентах у стойки.
+- **Пустые кресла из-за неявок**: Без напоминания записавшиеся пациенты забывают о визите, и рабочее время врача теряется.
+- **Записи в тетрадях и переписках**: Данные пациентов разрознены по блокнотам, телефонам и мессенджерам, поэтому общей картины нет ни у кого.
+
+#### От первого сообщения до пациента в кресле.
+
+Большинство клиник начинают с Ailo и Bandla, затем подключают остальные модули.
+
+- **Ailo (01 · ОТВЕТ) — Отвечает каждому пациенту**: Отвечает в Telegram, Instagram и WhatsApp за считаные секунды, на узбекском или русском, круглосуточно. (Передает пациента в Bandla)
+- **Bandla (02 · ЗАПИСЬ) — Записывает на приём**: Предлагает реальные свободные окна из расписания врачей и отправляет напоминания перед визитом. (Сохраняет визит в ILDAM)
+- **ILDAM (03 · УЧЁТ) — Ведёт базу пациентов**: Каждый пациент, визит и оплата в одной системе вместо блокнотов и звонков. (Готовит визит для Mirzo)
+- **Mirzo (04 · ЗАМЕТКИ) — Оформляет итоги визита**: Превращает консультацию врача в структурированные заметки и назначения без лишних ботов в кабинете. (Обновляет запись в ILDAM)
+
+#### Работает с инструментами, которые клиника уже использует
+
+Telegram, WhatsApp Business, Instagram Direct, LinkedIn, Google Calendar, Outlook, Zoom, Google Meet, Microsoft Teams, 1C, Click, Payme, Uzum
+
+#### Сколько времени регистратуры вы сможете освободить?
+
+- Сотрудники регистратуры и администраторы: 3
+- Часов на сообщения и звонки на одного сотрудника в неделю: 20
+- Средняя заработная плата в месяц: $391
+- Оценочная годовая экономия: ~$5 132 — Около $428 в месяц · 42 часа экономии каждую неделю
+- Предварительный расчёт: предполагает автоматизацию 70% рутинных часов, 50 рабочих недель и 160 рабочих часов в месяц.
+
+#### Создано для доверия, на котором держится клиника.
+
+- **Пациенты знают, с кем общаются**: Ассистент сразу предупреждает, что он автоматизирован, и запрашивает согласие перед сохранением имени или телефона.
+- **Медицинские вопросы передаются персоналу**: Ailo никогда не даёт медицинских рекомендаций. Симптомы, результаты анализов и жалобы сразу направляются живому сотруднику.
+- **Не продаются и не используются для обучения**: Данные пациентов используются только для обслуживания вашей клиники. Они не продаются и не используются для дообучения ИИ-моделей.
+- **Хранение согласовывается с каждой клиникой**: Место хранения данных согласуется письменно до запуска в соответствии с законодательством Республики Узбекистан о персональных данных.
+
+#### Три шага к готовой системе.
+
+1. **Анализ**: Изучаем входящие сообщения, расписание врачей и статистику неявок, определяем ключевые метрики.
+2. **Настройка**: Подключаем каналы связи, загружаем расписание и прайс-лист, обучаем администраторов.
+3. **Запуск**: Включаем систему и еженедельно сверяем результаты вместе с вами.
+
+GPTify OS также работает в учебных центрах, автосервисах и консалтинговых компаниях.
+
+#### Что клиники спрашивают чаще всего.
+
+**Будут ли пациенты знать, что общаются с ассистентом?**
+Да. Ailo представляется автоматическим ассистентом клиники, и ваши сотрудники могут перехватить диалог в любой момент.
+
+**Что происходит при медицинских вопросах?**
+Ailo не даёт медицинских консультаций. Вопросы о симптомах, результатах анализов, лечении и любые жалобы сразу передаются живому сотруднику.
+
+**На каких языках он работает?**
+На узбекском и русском языках. Ответ даётся на том языке, на котором пишет пациент.
+
+**Работает ли система с расписанием наших врачей?**
+Да. Bandla синхронизируется с Google Calendar, Outlook и графиком смен. Система проверяет свободные окна до подтверждения записи и отправляет напоминания.
+
+**Сколько времени занимает настройка?**
+Базовая настройка занимает от 48 часов до 5 рабочих дней. Затем мы проводим живое обучение персонала, передаём видеоинструкции и сопровождаем работу первые 14 дней.
+
+**Как защищены данные пациентов?**
+Вся работа ведётся на согласованных с вашей клиникой серверах с шифрованием баз данных и строгим контролем доступа. Данные остаются вашей собственностью и никогда не передаются на обучение ИИ-моделей.
+
+#### Бесплатный 30-минутный разбор для вашей клиники.
+
+Мы посмотрим, где ваша клиника теряет пациентов и рабочее время регистратуры, и предложим практический план без навязчивых продаж.
+
+Наше обещание: если во время звонка мы не найдём способов сэкономить от $2 000 в год, мы скажем об этом прямо.
+
+### About (https://gptify.si/ru/about.html)
+
+**Практичный искусственный интеллект для частных клиник, без громких слов.**
+
+GPTify OS отвечает на сообщения пациентов, записывает на приём, отправляет напоминания и ведёт историю обращений для частных клиник Узбекистана на узбекском и русском языках. Мы также внедряем систему для учебных центров, автосервисов и консалтинговых компаний.
+
+- **Кто стоит за проектом**: Мы — команда практиков B2B-продаж, маркетинга и прикладного ИИ из Европы и Центральной Азии с офисами в Берлине и Ташкенте.
+  - Шухрат Искандаров — Основатель и главный ИИ-стратег (Берлин)
+  - Давлатбек Искандаров — Научный руководитель и эксперт по ИИ (Узбекистан)
+- **Как мы работаем**: Прежде чем что-либо включать, мы изучаем текущую обработку сообщений, записей и неявок в клинике и согласовываем метрики. Затем подключаем каналы связи, загружаем графики врачей и прайс-лист, обучаем администраторов. После запуска еженедельно сверяем результаты вместе с вами.
+- **Как мы работаем с данными**: Пациенты получают уведомление об общении с автоматизированным ассистентом, и согласие запрашивается до отправки персональных данных. Место хранения данных согласуется с каждой клиникой в письменной форме. Мы используем официальные API Meta, зашифрованные базы данных и строгий контроль доступа; данные пациентов никогда не продаются и не используются для обучения моделей ИИ. Подробности — в нашей Политике конфиденциальности.
+- **Чем ещё мы занимаемся**: GPTify также издаёт еженедельный дайджест AI Insights for Sales & Marketing, развивает каталог ИИ-инструментов для продаж и маркетинга GTM Shelf и обучает команды в Узбекистане через GPTify Uzbekistan. Мы также создаём специализированные ИИ-агенты совместно с нашим партнёром Cubeo AI.
+- **Свяжитесь с нами**: Хотите увидеть работу GPTify OS на реальных диалогах вашей клиники? Напишите на team@gptify.co, в Telegram или воспользуйтесь страницей контактов.
+
+### Contact (https://gptify.si/ru/contact.html)
+
+**Поговорим о вашей клинике.**
+
+Забронируйте бесплатный 30-минутный разбор, задайте вопрос или напишите нам на узбекском, русском или английском языке.
+
+- Telegram: [@GPTify_uz_bot](https://t.me/GPTify_uz_bot?start=os_demo) (Самый быстрый способ связаться с нами.)
+- Email: team@gptify.co (Демонстрации, партнёрство и общие вопросы.)
+- Поддержка для клиник, использующих GPTify OS: support@gptify.co
+- Компания: ООО «GPTify Technologies», Ташкент, Узбекистан
+
+### Security and Architecture (https://gptify.si/ru/architecture.html)
+
+**Спроектировано для высокой скорости, защиты от утечек данных и надежного масштабирования.**
+
+Построено на мультимодельной маршрутизации LLM, изолированных границах данных и событийных вебхуках. Для Microsoft Azure, Google Cloud Vertex AI и высокопроизводительных бессерверных сред.
+
+- **Данные пациентов и конфиденциальность**: Данные пациентов шифруются, никогда не продаются и не используются для обучения ИИ-моделей.
+- **Мультимодельная маршрутизация LLM**: Умное распределение между Google Gemini 2.0 Flash (триаж до 800мс) и Azure OpenAI GPT-4o (клинические сценарии). Автоматическое переключение и локальное кэширование. (Gemini 2.0 Flash · Azure OpenAI · <800ms задержка)
+- **Анализ речи и аудиопотоков (Mirzo)**: Пайплайны Whisper Large-v3 и Gemini Multimodal для транскрибации звонков и голосовых заметок. Поддержка узбекских и русских диалектов. (Whisper Large-v3 · Gemini Multimodal · Речь UZ/RU)
+- **Изоляция данных клиентов без сохранения**: PostgreSQL со строгой безопасностью на уровне строк (RLS) и индексацией pgvector. Записи пациентов и данные бизнеса зашифрованы (AES-256) и не используются для обучения LLM. (AES-256 · Row-Level Security)
+- **Событийная диспетчеризация агентов**: Асинхронная шина событий для моментальной передачи данных (Ailo → Bandla → ILDAM). Открытые двусторонние вебхуки для Telegram Mini Apps, Click, Payme, 1C и Modme. (1C ERP Webhooks · Idempotent)
+
+---
+
+## Legal Policies (English)
+
+### Privacy Policy (https://gptify.si/privacy.html)
+
+Security & Data Governance
+
+### Privacy Policy & AI Data Protection
+
+Effective Date: October 1, 2026 · Last Updated: October 2026 · Version 2.4
+
+#### Core AI Data Principle: Zero Foundation Model Training
+
+GPTify OS adheres to strict enterprise data isolation. **Your operational data, patient records, customer messages, voice notes, and CRM records are NEVER used to train, retrain, or improve public foundation models** (including Microsoft Azure OpenAI, Google Cloud Gemini, or Anthropic Claude). Your proprietary data remains 100% yours and is strictly partitioned by tenant Row-Level Security (RLS).
+
+#### 1. Overview and Scope
+
+This Privacy Policy describes how **GPTify Technologies MChJ** ("GPTify", "we", "us", or "our"), operating the **GPTify OS** platform (including *Ailo*, *Bandla*, *ILDAM*, *Mirzo*, *Izlai*, and vertical fleets *MedPro²⁴*, *EduPro²⁴*, and *AutoPro²⁴* at `https://gptify.si`), collects, processes, stores, and protects data when businesses and their end-users access our autonomous operating software, Telegram Mini Apps, APIs, and communication webhooks.
+
+#### 2. Information We Process
+
+We process information under two distinct roles:
+
+- **Customer Account Data (Data Controller):** Business contact details, tenant registration credentials, billing information, and administrative account logs required to maintain enterprise subscriptions.
+- **Operational Business Data (Data Processor):** Customer service messages submitted through connected channels (Telegram, WhatsApp, Instagram Direct), appointment calendar requests, patient consultation notes, student tuition logs, and voice recordings processed on behalf of our enterprise business clients.
+
+#### 3. Purpose of Processing
+
+Operational data is processed strictly for the automated delivery of authorized platform workflows:
+
+- Routing incoming customer inquiries through the **Ailo** triage agent;
+- Checking real-time provider calendars and locking appointment slots via **Bandla**;
+- Creating and updating structured customer records in **ILDAM CRM**;
+- Transcribing audio consultations into structured clinical or meeting summaries via **Mirzo**;
+- Issuing local payment links and automated fiscal receipts via Click, Payme, and Uzum APIs.
+
+#### 4. Technical Security & Encryption Architecture
+
+We implement defense-in-depth security standards across all layers of the GPTify OS infrastructure:
+
+- **Encryption in Transit:** All HTTP API traffic, Telegram webhook updates, and database connections are enforced using TLS 1.3 with modern cipher suites.
+- **Encryption at Rest:** Database tables, encrypted vector stores (pgvector), and telemetry logs are encrypted using industry-standard AES-256 encryption.
+- **Multi-Tenant Data Isolation:** Every enterprise tenant's database records are segregated using PostgreSQL Row-Level Security (RLS), preventing cross-tenant leakage.
+- **Role-Based Access Control (RBAC):** Operational staff access is governed by strict least-privilege principles, multi-factor authentication (MFA), and immutable audit trails.
+
+#### 5. Third-Party AI Cloud Sub-processors
+
+To deliver low-latency intelligence, GPTify OS routes inference tasks to enterprise cloud providers under strict Enterprise Data Protection Agreements (DPAs):
+
+- **Microsoft Azure:** Azure OpenAI Service (GPT-4o / GPT-4o-mini) deployed in dedicated enterprise regions with zero-data-logging agreements.
+- **Google Cloud Platform:** Vertex AI (Gemini 2.0 Flash / Pro) utilized for sub-second classification and multimodal audio inference.
+- **Cloudflare:** Global Edge CDN, DDoS mitigation, and SSL termination.
+
+None of these sub-processors have rights to retain or inspect customer operational payloads outside the execution window.
+
+#### 6. Meta Platform Data (Instagram & WhatsApp) & Deletion Requests
+
+For inquiries handled via Instagram Direct or WhatsApp Business APIs through our Ailo engine, we process only the message text, sender identifier, and interaction timestamp required to fulfill the user's booking or inquiry request.
+
+**User Data Deletion Instructions:** Any end-user who has interacted with a business powered by GPTify OS on Instagram or WhatsApp may request the deletion of their conversation history by submitting an email to [privacy@gptify.co](mailto:privacy@gptify.co) with their username or telephone number. All associated conversation logs will be permanently purged within 7 business days.
+
+#### 7. Health and patient data
+
+Patient data is stored separately for each clinic, never sold, and never used to train AI models.
+
+#### 8. Regulatory Compliance
+
+GPTify OS is designed to follow the Republic of Uzbekistan Law No. ZRU-547 "On Personal Data", international GDPR principles for cross-border data transfer, and applicable local digital economy frameworks.
+
+#### 9. Contact and Data Protection Inquiries
+
+For inquiries regarding this policy, data processing agreements (DPA), or data subject access requests, please contact us at [team@gptify.co](mailto:team@gptify.co).
+
+### Terms of Service (https://gptify.si/terms.html)
+
+Terms of Service
+
+### Master Subscription & Service Agreement
+
+Effective Date: October 1, 2026 · Last Updated: October 2026 · Version 2.4
+
+#### 1. Acceptance of Terms
+
+These Terms of Service ("Terms") constitute a legally binding agreement between **GPTify Technologies MChJ** ("GPTify", "we", "us", or "our") and the enterprise entity or individual ("Customer", "you") subscribing to or accessing the **GPTify OS** software suite, APIs, Telegram Mini Apps, and vertical deployments (including *MedPro²⁴*, *EduPro²⁴*, *AutoPro²⁴*, and *AdvisoryPro²⁴*).
+
+By provisioning an account, executing an order form, or connecting messaging channels to GPTify OS, you confirm that you have read, understood, and agreed to these Terms and our Privacy Policy.
+
+#### 2. Description of the Platform
+
+GPTify OS is an autonomous agentic operating software platform designed for service-based businesses. The platform encompasses five interconnected core engines:
+
+- **Ailo:** Inbound omnichannel customer triage and communication routing across Telegram, WhatsApp, and Instagram Direct.
+- **Bandla:** Real-time calendar availability checking and appointment reservation.
+- **ILDAM:** Deal pipeline management, contact history, and customer relation records.
+- **Mirzo:** Audio transcription and meeting intelligence for private clinical consultations and corporate meetings.
+- **Izlai:** Outbound discovery and structured account prospecting.
+
+#### 3. Account Registration & Tenant Security
+
+Customer is responsible for maintaining the confidentiality of administrative credentials, API access tokens, and webhook secrets. Customer agrees to promptly notify GPTify of any unauthorized access or security breach.
+
+#### 4. Customer Data Ownership & Intellectual Property
+
+**Your Data is 100% Yours:** As between Customer and GPTify, Customer retains all right, title, and interest in and to all customer operational data, patient records, customer communications, and commercial files uploaded to or processed by GPTify OS.
+
+GPTify retains all intellectual property rights in and to the GPTify OS platform, underlying agentic orchestration code, design interfaces, algorithms, and documentation.
+
+#### 5. Acceptable Use Policy
+
+Customer agrees not to use GPTify OS to:
+
+- Send unsolicited bulk communications (spam) in violation of applicable telecommunication regulations;
+- Process or transmit malicious software, worms, or unauthorized penetration scripts;
+- Reverse-engineer, decompile, or extract the source code of the proprietary agent orchestration layer;
+- Violate any applicable laws or infringe the intellectual property rights of any third party.
+
+#### 6. Service Availability & Support SLA
+
+GPTify strives to maintain a **99.9% uptime** availability for core webhook routing and API gateways, excluding scheduled maintenance. Support is provided through dedicated enterprise Telegram channels and priority tickets in accordance with Customer's service tier.
+
+#### 7. Payment, Invoicing, and Subscriptions
+
+Subscription fees, initial configuration setup fees, and usage-based compute charges are invoiced in accordance with the executed commercial agreement. Local payments in Uzbekistan may be settled in Uzbek Soums (UZS) via bank transfer, Click, Payme, or Uzum.
+
+#### 8. Limitation of Liability
+
+To the maximum extent permitted by applicable law, neither party shall be liable for indirect, incidental, punitive, or consequential damages arising out of the use or inability to use the platform. GPTify's aggregate liability shall not exceed the total fees paid by Customer during the six (6) months preceding the claim.
+
+#### 9. Governing Law & Dispute Resolution
+
+These Terms shall be governed by and construed in accordance with the laws of the Republic of Uzbekistan. Any dispute arising out of or in connection with these Terms shall be resolved through friendly negotiations, or failing which, in the competent courts of Tashkent, Uzbekistan.
+
+#### 10. Contact Information
+
+For questions regarding these Terms or enterprise licensing agreements, please contact:
+**GPTify Technologies MChJ**
+Legal Department: [legal@gptify.co](mailto:legal@gptify.co)
+Support: [support@gptify.co](mailto:support@gptify.co)
+Website: https://gptify.si

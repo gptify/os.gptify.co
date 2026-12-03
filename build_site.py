@@ -4,7 +4,10 @@ build_site.py
 Complete builder for gptify.si clinic redesign.
 """
 import os
+import re
 import json
+from html import unescape
+from html.parser import HTMLParser
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 TRANS_JSON = os.path.join(BASE_DIR, 'translations_all.json')
@@ -13,6 +16,22 @@ with open(TRANS_JSON, encoding='utf-8') as f:
     T = json.load(f)
 
 SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzM3GZEDsWDc-3SUI4sySAWnJFn6ZolQaYkwo7W4VWG-79J3WVLYeQL7qs5jgAtkK_C_g/exec"
+
+INTEGRATIONS = [
+    ("Telegram", "#0369A1"),
+    ("WhatsApp Business", "#087F6A"),
+    ("Instagram Direct", "#BE185D"),
+    ("LinkedIn", "#3730A3"),
+    ("Google Calendar", "#B45309"),
+    ("Outlook", "#0369A1"),
+    ("Zoom", "#3730A3"),
+    ("Google Meet", "#087F6A"),
+    ("Microsoft Teams", "#7C3AED"),
+    ("1C", "#B45309"),
+    ("Click", "#0369A1"),
+    ("Payme", "#087F6A"),
+    ("Uzum", "#7C3AED"),
+]
 
 def get_css():
     return """/* GPTify OS Stylesheet */
@@ -297,6 +316,7 @@ def generate_footer(lang):
     <a href="{privacy_url}" style="display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; font-size: 15px; font-weight: 500; color: #172B2A">{T[lang]['footer_privacy']}</a>
     <a href="{terms_url}" style="display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; font-size: 15px; font-weight: 500; color: #172B2A">{T[lang]['footer_terms']}</a>
     <a href="{arch_url}" style="display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; font-size: 15px; font-weight: 500; color: #172B2A">{T[lang]['footer_security']}</a>
+    <a href="/llms.txt" style="display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; font-size: 15px; font-weight: 500; color: #172B2A">llms.txt</a>
   </nav>
   <div style="flex: 1 1 100%; font-size: 14px; color: #5F6F6D">© 2026 GPTify Technologies MChJ. All rights reserved.</div>
 </footer>
@@ -523,6 +543,10 @@ def generate_homepage(lang):
         else ('Oyiga qariyb {monthly} · haftasiga {hours} soat tejaladi' if lang == 'uz'
         else 'Примерно {monthly} в месяц · {hours} часа экономии каждую неделю')
     )
+    marquee_items = "\n          ".join(
+        f'<span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: {color}"></span>{name}</span>'
+        for name, color in INTEGRATIONS
+    )
 
     calc_script = """
 <script>
@@ -682,34 +706,10 @@ function updateSavings() {
     <div class="marquee-container" style="overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent)">
       <div class="marquee-track">
         <div style="display: flex; flex-wrap: nowrap; gap: 16px; padding-right: 16px">
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #0369A1"></span>Telegram</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #087F6A"></span>WhatsApp Business</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #BE185D"></span>Instagram Direct</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #3730A3"></span>LinkedIn</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #B45309"></span>Google Calendar</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #0369A1"></span>Outlook</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #3730A3"></span>Zoom</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #087F6A"></span>Google Meet</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #7C3AED"></span>Microsoft Teams</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #B45309"></span>1C</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #0369A1"></span>Click</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #087F6A"></span>Payme</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #7C3AED"></span>Uzum</span>
+          {marquee_items}
         </div>
         <div style="display: flex; flex-wrap: nowrap; gap: 16px; padding-right: 16px">
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #0369A1"></span>Telegram</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #087F6A"></span>WhatsApp Business</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #BE185D"></span>Instagram Direct</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #3730A3"></span>LinkedIn</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #B45309"></span>Google Calendar</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #0369A1"></span>Outlook</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #3730A3"></span>Zoom</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #087F6A"></span>Google Meet</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #7C3AED"></span>Microsoft Teams</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #B45309"></span>1C</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #0369A1"></span>Click</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #087F6A"></span>Payme</span>
-          <span style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; background: #F3F8F7; border: 1px solid #DCE8E6; border-radius: 999px; font-size: 16px; font-weight: 600; color: #172B2A; white-space: nowrap"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #7C3AED"></span>Uzum</span>
+          {marquee_items}
         </div>
       </div>
     </div>
@@ -1513,6 +1513,331 @@ def update_legal_page(file_name, title, lang='en'):
     with open(file_path, 'w', encoding='utf-8') as f:
         f.write(html)
 
+class _HTMLToMarkdown(HTMLParser):
+    """Convert legal page HTML inside <main> into clean plain Markdown."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.out = []
+        self._skip_depth = 0
+        self._link_href = None
+        self._link_text = []
+
+    def handle_starttag(self, tag, attrs):
+        tag = tag.lower()
+        if tag in ('svg', 'script', 'style'):
+            self._skip_depth += 1
+            return
+        if self._skip_depth:
+            return
+        attr_map = dict(attrs)
+        if tag == 'h1':
+            self.out.append('\n### ')
+        elif tag == 'h2':
+            self.out.append('\n#### ')
+        elif tag == 'h3':
+            self.out.append('\n##### ')
+        elif tag == 'p':
+            self.out.append('\n')
+        elif tag == 'li':
+            self.out.append('\n- ')
+        elif tag == 'br':
+            self.out.append('\n')
+        elif tag in ('strong', 'b'):
+            self.out.append('**')
+        elif tag in ('em', 'i'):
+            self.out.append('*')
+        elif tag == 'code':
+            self.out.append('`')
+        elif tag == 'a':
+            href = attr_map.get('href', '')
+            if href.startswith('/'):
+                href = f"https://gptify.si{href}"
+            self._link_href = href
+            self._link_text = []
+
+    def handle_endtag(self, tag):
+        tag = tag.lower()
+        if tag in ('svg', 'script', 'style'):
+            if self._skip_depth:
+                self._skip_depth -= 1
+            return
+        if self._skip_depth:
+            return
+        if tag in ('h1', 'h2', 'h3', 'p', 'div', 'ul', 'ol'):
+            self.out.append('\n')
+        elif tag in ('strong', 'b'):
+            self.out.append('**')
+        elif tag in ('em', 'i'):
+            self.out.append('*')
+        elif tag == 'code':
+            self.out.append('`')
+        elif tag == 'a' and self._link_href is not None:
+            label = ''.join(self._link_text).strip()
+            href = self._link_href
+            if href and label and label != href:
+                self.out.append(f"[{label}]({href})")
+            elif href:
+                self.out.append(href)
+            else:
+                self.out.append(label)
+            self._link_href = None
+            self._link_text = []
+
+    def handle_data(self, data):
+        if self._skip_depth:
+            return
+        cleaned = re.sub(r'[ \t\r\n]+', ' ', data)
+        if self._link_href is not None:
+            self._link_text.append(cleaned)
+        else:
+            if self.out and self.out[-1].endswith(' ') and cleaned.startswith(' '):
+                cleaned = cleaned.lstrip()
+            self.out.append(cleaned)
+
+    def get_markdown(self):
+        text = unescape(''.join(self.out))
+        lines = []
+        for raw_line in text.splitlines():
+            line = re.sub(r'^(#{1,6})\s+', r'\1 ', raw_line.strip())
+            if not line and (not lines or not lines[-1]):
+                continue
+            lines.append(line)
+        return '\n'.join(lines).strip()
+
+
+def extract_main_markdown(file_name):
+    """Extract clean Markdown from the <main> block of an existing HTML file."""
+    file_path = os.path.join(BASE_DIR, file_name)
+    if not os.path.exists(file_path):
+        return ""
+    with open(file_path, 'r', encoding='utf-8') as f:
+        content = f.read()
+    main_m = re.search(r'<main[^>]*>(.*?)</main>', content, re.DOTALL)
+    if not main_m:
+        return ""
+    parser = _HTMLToMarkdown()
+    parser.feed(main_m.group(1))
+    parser.close()
+    return parser.get_markdown()
+
+
+def _fmt_tags(val):
+    return ' · '.join(val) if isinstance(val, list) else str(val)
+
+
+def generate_llms_txt():
+    """Generate /llms.txt in llmstxt.org Markdown map format from live site data."""
+    en = T['en']
+    uz = T['uz']
+    ru = T['ru']
+    lines = [
+        "# GPTify OS",
+        "",
+        f"> {en['meta_description']}",
+        "",
+        (
+            f"{en['about_intro_p']} {en['hero_pilot_pill']}. {en['hero_microcopy']}. "
+            f"{en['demo_promise']} {en['privacy_p3_desc']} "
+            "GPTify OS is commercial software scoped per clinic after an operational review; "
+            "this site contains no paid placements, sponsored listings, or affiliate links."
+        ),
+        "",
+        "## Main Pages",
+        "",
+        f"- [{en['page_title']}](https://gptify.si/): {en['meta_description']}",
+        f"- [{en['about_page_title']}](https://gptify.si/about.html): {en['about_meta_desc']}",
+        f"- [{en['contact_page_title']}](https://gptify.si/contact.html): {en['contact_meta_desc']}",
+        f"- [{en['arch_page_title']}](https://gptify.si/architecture.html): {en['arch_meta_desc']}",
+        "- [Full Markdown Context (llms-full.txt)](https://gptify.si/llms-full.txt): Complete site content in plain Markdown across workflow tools, integrations, FAQ, architecture, and legal policies.",
+        "",
+        "## Multilingual Editions",
+        "",
+        f"- [{uz['page_title']}](https://gptify.si/uz/): {uz['meta_description']}",
+        f"- [{uz['about_page_title']}](https://gptify.si/uz/about.html): {uz['about_meta_desc']}",
+        f"- [{uz['contact_page_title']}](https://gptify.si/uz/contact.html): {uz['contact_meta_desc']}",
+        f"- [{uz['arch_page_title']}](https://gptify.si/uz/architecture.html): {uz['arch_meta_desc']}",
+        f"- [{ru['page_title']}](https://gptify.si/ru/): {ru['meta_description']}",
+        f"- [{ru['about_page_title']}](https://gptify.si/ru/about.html): {ru['about_meta_desc']}",
+        f"- [{ru['contact_page_title']}](https://gptify.si/ru/contact.html): {ru['contact_meta_desc']}",
+        f"- [{ru['arch_page_title']}](https://gptify.si/ru/architecture.html): {ru['arch_meta_desc']}",
+        "",
+        "## Contact",
+        "",
+        f"- Email: {en['demo_email']}",
+        "- Support (existing clinics): support@gptify.co",
+        "- Telegram: [@GPTify_uz_bot](https://t.me/GPTify_uz_bot?start=os_demo)",
+        f"- Company: {en['contact_company_name']}, {en['contact_company_loc']}",
+        "",
+        "## Optional",
+        "",
+        "- [Privacy Policy | GPTify OS](https://gptify.si/privacy.html): Data handling, encryption, Meta deletion instructions, and patient data isolation policy.",
+        "- [Terms of Service | GPTify OS](https://gptify.si/terms.html): Master subscription and service agreement governed by the laws of the Republic of Uzbekistan.",
+        "",
+    ]
+    return "\n".join(lines)
+
+
+def _format_lang_full_markdown(lang):
+    """Render full structured Markdown blocks for a single site language from T[lang]."""
+    t = T[lang]
+    prefix = f"/{lang}/" if lang != 'en' else "/"
+    base_url = f"https://gptify.si{prefix}"
+    lang_label = {'en': 'English', 'uz': "O‘zbekcha (Uzbek)", 'ru': 'Русский (Russian)'}[lang]
+    integration_names = ", ".join(name for name, _ in INTEGRATIONS)
+
+    blocks = [
+        f"## Language Edition: {lang_label} ({base_url})",
+        "",
+        f"### Home ({base_url})",
+        "",
+        f"**{t['hero_h1_p1']} {t['hero_h1_p2']}**",
+        "",
+        t['hero_sub'],
+        "",
+        f"- Offer: {t['hero_btn_demo']} ({t['hero_microcopy']})",
+        f"- Pilot Status: {t['hero_pilot_pill']} — {t['pilot_desc']}",
+        "",
+        f"#### {t['problem_title']}",
+        "",
+        f"- **{t['problem_c1_title']}**: {t['problem_c1_desc']}",
+        f"- **{t['problem_c2_title']}**: {t['problem_c2_desc']}",
+        f"- **{t['problem_c3_title']}**: {t['problem_c3_desc']}",
+        f"- **{t['problem_c4_title']}**: {t['problem_c4_desc']}",
+        "",
+        f"#### {t['how_title']}",
+        "",
+        t['how_sub'],
+        "",
+        f"- **{t['how_s1_name']} ({t['how_s1_tag']}) — {t['how_s1_role']}**: {t['how_s1_desc']} ({t['how_s1_next']})",
+        f"- **{t['how_s2_name']} ({t['how_s2_tag']}) — {t['how_s2_role']}**: {t['how_s2_desc']} ({t['how_s2_next']})",
+        f"- **{t['how_s3_name']} ({t['how_s3_tag']}) — {t['how_s3_role']}**: {t['how_s3_desc']} ({t['how_s3_next']})",
+        f"- **{t['how_s4_name']} ({t['how_s4_tag']}) — {t['how_s4_role']}**: {t['how_s4_desc']} ({t['how_s4_next']})",
+        "",
+        f"#### {t['integrations_eyebrow']}",
+        "",
+        integration_names,
+        "",
+        f"#### {t['calc_title']}",
+        "",
+        f"- {t['calc_team_label']}: 3",
+        f"- {t['calc_hours_label']}: 20",
+        f"- {t['calc_salary_label']}: $391",
+        f"- {t['calc_card_title']}: {t['calc_card_year_default']} — {t['calc_card_sub_default']}",
+        f"- {t['calc_disclaimer']}",
+        "",
+        f"#### {t['privacy_title']}",
+        "",
+        f"- **{t['privacy_p1_title']}**: {t['privacy_p1_desc']}",
+        f"- **{t['privacy_p2_title']}**: {t['privacy_p2_desc']}",
+        f"- **{t['privacy_p3_title']}**: {t['privacy_p3_desc']}",
+        f"- **{t['privacy_p4_title']}**: {t['privacy_p4_desc']}",
+        "",
+        f"#### {t['process_title']}",
+        "",
+        f"1. **{t['process_s1_name']}**: {t['process_s1_desc']}",
+        f"2. **{t['process_s2_name']}**: {t['process_s2_desc']}",
+        f"3. **{t['process_s3_name']}**: {t['process_s3_desc']}",
+        "",
+        t['process_cross_industry'],
+        "",
+        f"#### {t['faq_title']}",
+        "",
+    ]
+
+    for i in range(1, 7):
+        blocks.append(f"**{t[f'faq_q{i}']}**")
+        blocks.append(t[f'faq_a{i}'])
+        blocks.append("")
+
+    blocks.extend([
+        f"#### {t['demo_title']}",
+        "",
+        t['demo_sub'],
+        "",
+        t['demo_promise'],
+        "",
+        f"### About ({base_url}about.html)",
+        "",
+        f"**{t['about_h1_p1']} {t['about_h1_p2']}**",
+        "",
+        t['about_intro_p'],
+        "",
+        f"- **{t['about_team_title']}**: {t['about_team_intro']}",
+        f"  - {t['team_si_name']} — {t['team_si_role']} ({t['team_si_loc']})",
+        f"  - {t['team_di_name']} — {t['team_di_role']} ({t['team_di_loc']})",
+        f"- **{t['about_method_title']}**: {t['about_method_p']}",
+        f"- **{t['about_data_title']}**: {t['about_data_p']}",
+        f"- **{t['about_wider_title']}**: {t['about_wider_p']}",
+        f"- **{t['about_talk_title']}**: {t['about_talk_p']}",
+        "",
+        f"### Contact ({base_url}contact.html)",
+        "",
+        f"**{t['contact_h1_p1']} {t['contact_h1_p2']}**",
+        "",
+        t['contact_sub'],
+        "",
+        f"- Telegram: [@GPTify_uz_bot](https://t.me/GPTify_uz_bot?start=os_demo) ({t['contact_tg_desc']})",
+        f"- Email: team@gptify.co ({t['contact_email_desc']})",
+        f"- {t['contact_support_title']}: support@gptify.co",
+        f"- {t['contact_company_title']}: {t['contact_company_name']}, {t['contact_company_loc']}",
+        "",
+        f"### Security and Architecture ({base_url}architecture.html)",
+        "",
+        f"**{t['arch_title']}**",
+        "",
+        t['arch_sub'],
+        "",
+        f"- **{t['arch_patient_tag']}**: {t.get('arch_patient_lead', '')}",
+        f"- **{t['arch_p1_title']}**: {t['arch_p1_desc']} ({_fmt_tags(t['arch_p1_tags'])})",
+        f"- **{t['arch_p2_title']}**: {t['arch_p2_desc']} ({_fmt_tags(t['arch_p2_tags'])})",
+        f"- **{t['arch_p3_title']}**: {t['arch_p3_desc']} ({_fmt_tags(t.get('arch_p3_tags', ''))})",
+        f"- **{t['arch_p4_title']}**: {t['arch_p4_desc']} ({_fmt_tags(t.get('arch_p4_tags', ''))})",
+        "",
+    ])
+    return "\n".join(blocks)
+
+
+def generate_llms_full_txt():
+    """Generate /llms-full.txt in plain Markdown directly from site content and legal pages."""
+    en = T['en']
+    privacy_md = extract_main_markdown('privacy.html')
+    terms_md = extract_main_markdown('terms.html')
+
+    parts = [
+        "# GPTify OS — Full Documentation",
+        "",
+        f"> {en['meta_description']}",
+        "",
+        "Canonical URL: https://gptify.si/",
+        "Pricing & Commercial Model: Custom clinic implementation scoped after a free 30-minute review. No public fixed-price tiers are listed on the site.",
+        "Sponsorship & Affiliate Disclosure: This site contains no paid placements, sponsored listings, or affiliate links.",
+        "",
+        "---",
+        "",
+        _format_lang_full_markdown('en'),
+        "---",
+        "",
+        _format_lang_full_markdown('uz'),
+        "---",
+        "",
+        _format_lang_full_markdown('ru'),
+        "---",
+        "",
+        "## Legal Policies (English)",
+        "",
+        "### Privacy Policy (https://gptify.si/privacy.html)",
+        "",
+        privacy_md,
+        "",
+        "### Terms of Service (https://gptify.si/terms.html)",
+        "",
+        terms_md,
+        "",
+    ]
+    return "\n".join(parts)
+
+
 def main():
     print("Writing style.min.css...")
     with open(os.path.join(BASE_DIR, 'style.min.css'), 'w', encoding='utf-8') as f:
@@ -1556,6 +1881,13 @@ def main():
     print("Updating privacy.html and terms.html...")
     update_legal_page('privacy.html', 'Privacy Policy', 'en')
     update_legal_page('terms.html', 'Terms of Service', 'en')
+
+    # LLM discovery files (generated from T, INTEGRATIONS, and updated legal pages)
+    print("Generating llms.txt and llms-full.txt...")
+    with open(os.path.join(BASE_DIR, 'llms.txt'), 'w', encoding='utf-8') as f:
+        f.write(generate_llms_txt())
+    with open(os.path.join(BASE_DIR, 'llms-full.txt'), 'w', encoding='utf-8') as f:
+        f.write(generate_llms_full_txt())
 
     print("ALL FILES GENERATED SUCCESSFULLY!")
 
